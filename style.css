@@ -388,3 +388,27 @@ a.contact__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); 
   .brands .brands__more { grid-column: 1 / -1; }
   .hero__ctas .btn { flex: 1 1 100%; }
 }
+
+/* ---------- Crédito Presença Digital ---------- */
+.footer__bottom-inner { display: flex; flex-direction: column; align-items: center; gap: .9rem; text-align: center; }
+.footer__bottom-inner p { margin: 0; }
+.credit {
+  display: inline-flex; align-items: center; gap: .6rem;
+  color: #9fb0d6; font-size: .78rem; font-weight: 600; text-decoration: none;
+  transition: color .2s ease;
+}
+.credit:hover { color: #fff; }
+.credit__logo {
+  display: inline-flex; background: #fff; border-radius: 999px; padding: .3rem .75rem;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.credit__logo img { height: 20px; width: auto; }
+.credit:hover .credit__logo { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, .3); }
+@media (min-width: 900px) {
+  .footer__bottom-inner { flex-direction: row; justify-content: space-between; text-align: left; }
+  .footer__bottom-inner { padding-right: 5rem; }
+  .footer__bottom-inner p { text-align: left; }
+}
+@media (max-width: 899px) {
+  .footer__bottom { padding-bottom: 5.5rem; } /* espaço para o botão flutuante */
+}
