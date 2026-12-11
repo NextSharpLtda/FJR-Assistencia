@@ -412,3 +412,8 @@ a.contact__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); 
 @media (max-width: 899px) {
   .footer__bottom { padding-bottom: 5.5rem; } /* espaço para o botão flutuante */
 }
+
+/* ---------- Mapa ---------- */
+.map { margin-top: 1.5rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 4px solid #fff; }
+.map iframe { display: block; width: 100%; height: 340px; border: 0; }
+@media (min-width: 900px) { .map iframe { height: 420px; } }

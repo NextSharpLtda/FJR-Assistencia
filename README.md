@@ -12,7 +12,6 @@ assets/           logo.svg, favicon.svg, fotos e imagem de compartilhamento
 
 ## O que falta preencher com o cliente
 Procure no `index.html` por:
-- `Seu endereço aqui` e `Bairro, Cidade - RJ` (seção Contato e dados estruturados no `<head>`)
 - `Seg. a sáb., 8h às 18h` (horário de atendimento, confirmar)
 - `https://nextsharpltda.github.io/FJR-Assistencia/` (link canônico, trocar pelo endereço final)
 
