@@ -417,3 +417,10 @@ a.contact__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); 
 .map { margin-top: 1.5rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 4px solid #fff; }
 .map iframe { display: block; width: 100%; height: 340px; border: 0; }
 @media (min-width: 900px) { .map iframe { height: 420px; } }
+
+/* ---------- Telefones ---------- */
+.contact__tel { color: inherit; text-decoration: none; }
+.contact__tel:hover { color: var(--orange-600); text-decoration: underline; }
+.footer__brand .footer__phones { margin-top: .4rem; font-weight: 700; }
+.footer__phones a { color: #fff; text-decoration: none; }
+.footer__phones a:hover { color: var(--yellow); }
