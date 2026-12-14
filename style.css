@@ -487,3 +487,17 @@ a.contact__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); 
 @media (min-width: 900px) { .hero__inner { grid-template-columns: 1.05fr .95fr; gap: 3rem; } }
 .equip__label { white-space: normal; line-height: 1.15; border-radius: 10px; text-overflow: clip; }
 .hero__media .hero__card { margin-top: 1rem; }
+/* Mosaico com 11 equipamentos */
+.equip {
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+  grid-template-areas:
+    "ac ac gel"
+    "comb pad gel"
+    "lava frz res"
+    "chapa fog aq"
+    "gym gym more";
+  aspect-ratio: 500 / 690;
+}
+.equip__item--aq { grid-area: aq; } .equip__item--gym { grid-area: gym; }
+.equip__item--gym img { width: 80%; }
+@media (min-width: 900px) { .hero__media { max-width: 480px; } }

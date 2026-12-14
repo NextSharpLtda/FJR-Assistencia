@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160">
+  <defs>
+    <linearGradient id="belt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4458"/><stop offset="1" stop-color="#151a26"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2f7"/><stop offset="1" stop-color="#9aa8bd"/></linearGradient>
+    <linearGradient id="post" x1="0" x2="1"><stop offset="0" stop-color="#c3cedd"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#8d9bb1"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="150" rx="132" ry="6" fill="#0c1f4d" opacity=".25"/>
+  <path d="M206 132 232 40" stroke="url(#post)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M30 120h190l14 14H44Z" fill="url(#belt)"/>
+  <path d="M26 112h198a10 10 0 0 1 10 10v4H36a10 10 0 0 1-10-10Z" fill="url(#frame)" stroke="#8d9bb1" stroke-width="1.5"/>
+  <path d="M40 118h176" stroke="#f26a0f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 134h200" stroke="#1b2131" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#6b7a94"><circle cx="44" cy="140" r="6"/><circle cx="224" cy="140" r="6"/></g>
+  <path d="M232 40 186 50" stroke="url(#post)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="214" y="16" width="62" height="34" rx="7" fill="#0f1a33" transform="rotate(-8 245 33)"/>
+  <g transform="rotate(-8 245 33)">
+    <rect x="220" y="21" width="34" height="18" rx="3" fill="#163a7a"/>
+    <text x="237" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#38d0ff">8.5</text>
+    <circle cx="264" cy="26" r="3" fill="#25d366"/><circle cx="264" cy="36" r="3" fill="#f26a0f"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 230">
+  <defs>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e8edf4"/><stop offset="1" stop-color="#bfcad8"/></linearGradient>
+    <radialGradient id="f" cx=".5" cy=".8" r=".7"><stop offset="0" stop-color="#d6f3ff"/><stop offset=".45" stop-color="#38b6ff"/><stop offset="1" stop-color="#1546b8"/></radialGradient>
+    <linearGradient id="pipe" x1="0" x2="1"><stop offset="0" stop-color="#d9e1ec"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#8d9bb1"/></linearGradient>
+    <linearGradient id="cu" x1="0" x2="1"><stop offset="0" stop-color="#c9742f"/><stop offset=".5" stop-color="#f2a35e"/><stop offset="1" stop-color="#9a5420"/></linearGradient>
+  </defs>
+  <rect x="68" y="0" width="24" height="26" fill="url(#pipe)"/>
+  <rect x="30" y="22" width="100" height="160" rx="10" fill="url(#b)" stroke="#a9b6c9" stroke-width="1.5"/>
+  <path d="M36 30h88" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="48" y="48" width="64" height="18" rx="4" fill="#0f1a33"/>
+  <text x="80" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#ff8a3d">42°C</text>
+  <rect x="52" y="80" width="56" height="44" rx="6" fill="#1b2741"/>
+  <g fill="url(#f)"><path d="M62 118c-2-8 4-12 4-20 4 6 6 10 4 20Z"/><path d="M76 118c-3-10 5-16 4-26 6 8 8 14 5 26Z"/><path d="M92 118c-2-8 4-12 4-20 4 6 6 10 4 20Z"/></g>
+  <rect x="56" y="116" width="48" height="4" rx="2" fill="#38b6ff" opacity=".5"/>
+  <circle cx="62" cy="148" r="9" fill="#e9eef5" stroke="#6b7a94" stroke-width="2.5"/><path d="M62 141v6" stroke="#1f2b44" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="98" cy="148" r="9" fill="#e9eef5" stroke="#6b7a94" stroke-width="2.5"/><path d="M98 141v6" stroke="#1f2b44" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="168" r="2.5" fill="#25d366"/>
+  <g fill="url(#cu)"><rect x="46" y="182" width="9" height="40" rx="2"/><rect x="76" y="182" width="9" height="34" rx="2"/><rect x="106" y="182" width="9" height="40" rx="2"/></g>
+  <g fill="#ffd21f"><rect x="42" y="196" width="17" height="7" rx="2"/><rect x="102" y="196" width="17" height="7" rx="2"/></g>
+  <rect x="72" y="198" width="17" height="7" rx="2" fill="#f26a0f"/>
+</svg>
