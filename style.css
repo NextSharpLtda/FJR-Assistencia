@@ -501,3 +501,9 @@ a.contact__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); 
 .equip__item--aq { grid-area: aq; } .equip__item--gym { grid-area: gym; }
 .equip__item--gym img { width: 80%; }
 @media (min-width: 900px) { .hero__media { max-width: 480px; } }
+/* Selo do topo: WhatsApp em cada número */
+.hero__media .hero__card { display: block; padding: .7rem 1.1rem .8rem; }
+.hero__card small { margin-bottom: .2rem; }
+.hero__tel { display: inline-flex; align-items: center; gap: .45rem; color: var(--navy-800); text-decoration: none; padding: .12rem 0; }
+.hero__card .hero__tel .icon { width: 1.35rem; height: 1.35rem; color: var(--whats); }
+.hero__tel:hover strong { color: var(--whats-600); }
